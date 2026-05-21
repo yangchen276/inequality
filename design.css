@@ -1,0 +1,127 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    font-size: 18px; /* FIXED: Increased from browser default for better readability */
+    color: #2d3748;
+    background-color: #f7fafc;
+    margin: 0;
+    padding: 0;
+}
+
+/* Layout Container */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Navigation Menu */
+nav {
+    background: #0f172a; /* FIXED: Deep Midnight Blue */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-links li {
+    padding: 18px 20px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.05rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #2cc78a; /* FIXED: Bright teal green accent on hover */
+}
+
+/* Header Banner */
+header {
+    background-color: #1e293b; /* FIXED: Rich Slate Blue */
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 15px 0;
+    font-size: 2.8rem; /* FIXED: Scaled up for hierarchy */
+}
+
+header p {
+    font-size: 1.3rem; /* FIXED: Scaled up */
+    color: #cbd5e1;
+    margin: 0;
+}
+
+/* Visual Headings */
+h2 {
+    color: #1e293b; /* FIXED: Matches Slate Blue theme */
+    border-bottom: 3px solid #2cc78a; /* FIXED: Strategic green underline showing reform/growth */
+    padding-bottom: 12px;
+    margin-top: 40px;
+    font-size: 2rem;
+}
+
+h3 {
+    color: #0f172a;
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+/* Flexbox Grid Cards */
+.about-grid {
+    display: flex;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.about-item, .card {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #0d9488; /* FIXED: Deep teal accent border instead of orange */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04); /* Slightly softer drop shadow */
+}
+
+/* Lists */
+ul {
+    padding-left: 25px;
+}
+
+ul li {
+    margin-bottom: 14px;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #0f172a; /* FIXED: Deep Midnight Blue */
+    color: #ffffff;
+    margin-top: 80px;
+    font-size: 1rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .about-grid {
+        flex-direction: column;
+    }
+    header h1 {
+        font-size: 2.2rem;
+    }
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Global Inequality Data</title>
+    <link rel="stylesheet" href="design.css">
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background-color: #ffffff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        th {
+            background-color: #1e293b; /* FIXED: Coordinated with header color */
+            color: #ffffff;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        tr:hover {
+            background-color: #f1f5f9;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #0d9488; /* FIXED: Coordinated highlight to deep teal */
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="intro.html">Inequality Today</a></li>
+            <li><a href="stats.html">Data</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="about.html">About Our Mission</a></li>
+        </ul>
+    </nav>
+    <header>
+        <h1>Inequality by the Numbers</h1>
+        <p>Analyzing the widening gap in global wealth and income.</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Global Wealth Distribution</h2>
+            <p>The following data highlights the disparity between the world's richest individuals and the remaining population as of 2026.</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Group</th>
+                        <th>Wealth Share</th>
+                        <th>Resource Access</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="highlight">Top 1%</td>
+                        <td>43.4%</td>
+                        <td>Total</td>
+                    </tr>
+                    <tr>
+                        <td>Middle 40%</td>
+                        <td>39.2%</td>
+                        <td>Partial</td>
+                    </tr>
+                    <tr>
+                        <td>Bottom 50%</td>
+                        <td>&lt; 2.0%</td>
+                        <td>Critical Lack</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <div class="about-grid">
+            <div class="about-item">
+                <h3>The Gini Coefficient</h3>
+                <p>A score of <strong>0.67</strong> globally indicates extreme inequality. Our goal is to advocate for policies that bring this number closer to 0.30.</p>
+            </div>
+            <div class="about-item">
+                <h3>Social Protection</h3>
+                <p>Currently, <strong>3.8 billion people</strong> lack any form of social safety net, making them highly vulnerable to economic shifts.</p>
+            </div>
+        </div>
+
+        <section class="card">
+            <h2>Why Data Matters</h2>
+            <p>Without accurate monitoring, inequality remains invisible. By documenting these gaps, we provide the "political will" needed to change tax codes and social spending globally.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Inequality Project. Data sourced from the World Inequality Database.</p>
+    </footer>
+</body>
+</html>
